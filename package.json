@@ -1,0 +1,27 @@
+{
+  "name": "usof_hpi",
+  "version": "1.0.0",
+  "description": "Recreation of stackowerflow as part of the khpi education marathon program",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "nodemon index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/polittraaa/usof_hpi.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/polittraaa/usof_hpi/issues"
+  },
+  "homepage": "https://github.com/polittraaa/usof_hpi#readme",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "mysql2": "^3.14.4",
+    "nodemon": "^3.1.10"
+  }
+}
